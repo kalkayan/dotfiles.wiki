@@ -174,3 +174,4 @@ gT or :tabprev or :tabp # move to the previous tab
 :tabdo command          # run the command on all tabs (e.g. :tabdo q - closes all opened tabs)
 ```
 
+[Taking from vim-cheatsheet](https://github.com/hackjutsu/vim-cheatsheet)
